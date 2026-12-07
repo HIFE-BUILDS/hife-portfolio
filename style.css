@@ -102,6 +102,12 @@ button {
     transition: color var(--transition);
     box-shadow: 0 8px 30px rgba(56, 229, 155, 0.4);
 }
+@media (max-width: 600px) {
+    .logo {
+    font-size: 10px;
+    width: 100%;
+}
+}
 .footer-logo {
     font-size: 25px;
     font-weight: 400;
@@ -358,10 +364,11 @@ box-shadow: 0 8px 30px rgba(56, 229, 155, 0.4);
 .hero-greeting,
 .section-label {
     font-family: var(--font-mono);
-    font-size: 12px;
+    font-size: 14px;
     color: var(--green);
     letter-spacing: 2px;
     margin-bottom: 20px;
+    box-shadow: 0 8px 30px rgba(56, 229, 155, 0.4);
 }
 
 .hero h2 {
@@ -781,6 +788,20 @@ box-shadow: 0 8px 30px rgba(56, 229, 155, 0.4);
     gap: 16px;
 }
 
+
+.approach {
+    text-align: center;
+    margin: 25px;
+     box-shadow: 0 8px 30px rgba(56, 229, 155, 0.4);
+}
+.my-approach h5 {
+    color: #2fca87;
+    font-weight: 700;
+     box-shadow: 0 8px 30px rgba(56, 229, 155, 0.4);
+}
+.my-approach p {
+font-size: smaller;
+}
 
 /* 9. CONTACT SECTION */
 
