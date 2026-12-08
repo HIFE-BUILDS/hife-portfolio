@@ -410,6 +410,7 @@ box-shadow: 0 8px 30px rgba(56, 229, 155, 0.4);
     flex-wrap: wrap;
     gap: 25px;
     justify-content: center;
+    margin-top: 10px;
 }
 
 .btn {
@@ -788,20 +789,6 @@ box-shadow: 0 8px 30px rgba(56, 229, 155, 0.4);
     gap: 16px;
 }
 
-
-.approach {
-    text-align: center;
-    margin: 25px;
-     box-shadow: 0 8px 30px rgba(56, 229, 155, 0.4);
-}
-.my-approach h5 {
-    color: #2fca87;
-    font-weight: 700;
-     box-shadow: 0 8px 30px rgba(56, 229, 155, 0.4);
-}
-.my-approach p {
-font-size: smaller;
-}
 
 /* 9. CONTACT SECTION */
 
